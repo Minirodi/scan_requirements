@@ -6,5 +6,4 @@ Script Python autonome (0 dépendance externe) qui parcourt les fichiers `.py` d
 
 Analyser le dossier courant :
 ```bash
-python scan_requirements.py
-python scan_requirements.py "C:\cheminers\mon_projet"
+python scan_requirements.py "C:\chemin\vers\mon_projet"
